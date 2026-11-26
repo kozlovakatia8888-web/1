@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5477bb24-cdb4-4e5a-bde9-fbf75adf8513">
+  <name>Заказы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заказы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Сотрудники</content>
+  <content>Catalog.Рестораны</content>
+  <content>Catalog.Блюда</content>
+  <content>Catalog.СкидочныеКарты</content>
+  <content>Catalog.Клиенты</content>
+  <content>Catalog.ПодарочныеСертификаты</content>
+  <content>Enum.РазделыМеню</content>
+  <content>InformationRegister.СтоимостьБлюда</content>
+  <content>CommonModule.РаботаСоСправочником</content>
+  <content>CommonModule.РаботаСДокументами</content>
+  <content>CommonModule.РаботаСПользователями</content>
+  <content>Document.Заказ</content>
+  <content>Report.ПогашенныеСертификаты</content>
+  <content>Report.ПродажиОфициантов</content>
+  <content>Catalog.Продукты</content>
+  <content>Catalog.Поставщики</content>
+  <content>InformationRegister.ОбязательныеОстатки</content>
+  <content>AccumulationRegister.ОстаткиПродуктов</content>
+  <content>AccumulationRegister.ВзаиморасчетыСПоставщиками</content>
+  <content>Document.ПоступлениеПродуктов</content>
+  <content>Document.СписаниеПродуктов</content>
+  <content>Document.ОплатаПоставщику</content>
+  <content>Report.ОстаткиПродуктовОтчет</content>
+  <content>Report.ДолгиПоставщикам</content>
+</mdclass:Subsystem>

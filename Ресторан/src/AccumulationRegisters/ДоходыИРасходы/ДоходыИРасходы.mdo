@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6bd87393-1883-476f-840a-31b4c7980fd7">
+  <producedTypes>
+    <selectionType typeId="9e2b8e3c-567c-4d83-96ac-ed3f57cf014b" valueTypeId="781aefa6-818b-4678-bc33-a5618de0be5f"/>
+    <listType typeId="ace6dbaa-8db3-4cb8-873f-62c537084662" valueTypeId="06263cdd-9d23-4b46-9904-d0c807347d07"/>
+    <managerType typeId="f31e48e7-f41b-4580-8365-fc6fb9288312" valueTypeId="6ae75cc1-c596-404c-a3bb-df4ed14795e4"/>
+    <recordSetType typeId="c02c6c69-e188-4a83-92ef-554c73a4d342" valueTypeId="c42d34eb-7377-475f-9884-fa61c68829cd"/>
+    <recordKeyType typeId="e0aa2d1e-92c4-497a-99d3-991ea3d1b503" valueTypeId="7c65f931-45b6-4490-85c9-e33f86f62c4a"/>
+    <recordType typeId="2b152969-3a0d-4009-afd4-d89f5277399f" valueTypeId="80634468-cf16-4f4a-ad85-958f42c8f700"/>
+  </producedTypes>
+  <name>ДоходыИРасходы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Доходы и расходы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="3fbd730e-83b8-4022-ad42-2c1e90fc246f">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="54c66afd-6b84-471a-906b-d8965065f535">
+    <name>Ресторан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ресторан</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Рестораны</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="cfd91459-8520-43d2-bf17-4375442d1c59">
+    <name>Статья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статья</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатьиДоходовИРасходов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7cfe3c3d-29df-43f2-8131-42b6f9d77ae7">
+  <producedTypes>
+    <objectType typeId="bd912e74-83bd-4d83-b7df-22ace688b082" valueTypeId="17c325c9-f5a9-4a34-b12f-969cbe9ef011"/>
+    <managerType typeId="ce082752-57bb-4c12-b502-aab48a190c2c" valueTypeId="b20abe2e-c16f-449a-b7b3-e8631de718c6"/>
+  </producedTypes>
+  <name>ПогашенныеСертификаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>О погашенных сертификатах</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ПогашенныеСертификаты.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="d9786c3f-b229-42f9-a37e-ac1f8df1a8bd">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

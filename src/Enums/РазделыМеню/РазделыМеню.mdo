@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="00aaaf5e-a146-4276-8c76-5d97127929d1">
+  <producedTypes>
+    <refType typeId="93c3d0b0-7a25-4d87-b8c7-9240651021be" valueTypeId="00c4019e-95e1-4c9b-8094-72bbe81295c9"/>
+    <listType typeId="a149aed5-05da-4701-b15a-ca13d315b751" valueTypeId="cce2e537-9667-483d-9170-25b86711168c"/>
+    <managerType typeId="723d4fe1-65ae-44c2-a57d-3e944e406eda" valueTypeId="b17c23b0-6e02-45ea-a5f9-ad77c2969c1d"/>
+  </producedTypes>
+  <name>РазделыМеню</name>
+  <synonym>
+    <key>ru</key>
+    <value>Разделы меню</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="f191bd60-6779-407b-9bc3-c890a2f85a84">
+    <name>ХолодныеЗакуски</name>
+    <synonym>
+      <key>ru</key>
+      <value>Холодные закуски</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="747f374c-9a6d-4620-9f72-3f21b388bed6">
+    <name>ГорячиеЗакуски</name>
+    <synonym>
+      <key>ru</key>
+      <value>Горячие закуски</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="060b2157-fb43-4359-a0fe-302f6c28e68f">
+    <name>Супы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Супы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a7edcc11-211c-4d88-a4e8-34e7bce668fb">
+    <name>Пицца</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пицца</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f230db3d-e549-4869-9c9f-2de2d169da65">
+    <name>РоллыИСуши</name>
+    <synonym>
+      <key>ru</key>
+      <value>Роллы и суши</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d077ede1-32b9-477f-befd-9519b52a41f0">
+    <name>Напитки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Напитки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="19653518-8692-4e2e-a1c6-415e27add7cc">
+    <name>ГорячиеБлюда</name>
+    <synonym>
+      <key>ru</key>
+      <value>Горячие блюда</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="39ceb88b-2e5b-4030-932e-ede2b53c33bb">
+    <name>Десерты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Десерты</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

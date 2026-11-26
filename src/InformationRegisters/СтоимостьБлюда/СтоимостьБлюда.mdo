@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dec94a1d-d283-4438-908a-5c0cd5c0f9e3">
+  <producedTypes>
+    <selectionType typeId="3929f3ee-bae3-45ba-ad55-248fdf2e5ff9" valueTypeId="4a0b0ed3-66b8-4784-a4e0-d0c6efd42e8e"/>
+    <listType typeId="b16abca3-d8c1-430a-aca8-f6f5d60b88ad" valueTypeId="bd701a70-100e-4de7-887e-7f96ee71b25e"/>
+    <managerType typeId="ad676595-b823-4351-992d-86225ca0675e" valueTypeId="943c4091-aaf1-44da-92cb-e56e664f805c"/>
+    <recordSetType typeId="1268d1ed-631c-4fa9-8472-cb836c0d7245" valueTypeId="031ffc82-abe6-423c-9c1f-d8e8ddb7397d"/>
+    <recordKeyType typeId="6e02c095-0d2e-4941-961b-f6fad8a82042" valueTypeId="53f298bb-13c9-4f3a-bf69-91f78a45509c"/>
+    <recordType typeId="65997287-9bd2-482d-be28-86028705bdb7" valueTypeId="548279fe-c3e5-4ad8-bfda-8e5f320263be"/>
+    <recordManagerType typeId="b658729b-fa7d-44b4-9d02-de8e8320833e" valueTypeId="acd6f6c6-6cac-41fc-ba3c-d976c30787c1"/>
+  </producedTypes>
+  <name>СтоимостьБлюда</name>
+  <synonym>
+    <key>ru</key>
+    <value>Стоимость блюда</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.СтоимостьБлюда.Form.ФормаЗаписи</defaultRecordForm>
+  <informationRegisterPeriodicity>Month</informationRegisterPeriodicity>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="8bde2324-adcb-468d-8580-9f6f8a50cf7d">
+    <name>Стоимость</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стоимость</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="9c4230ac-92ce-4727-a27f-1451ba65161d">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="a13bbdf3-738f-435a-a95b-16d150736f7d">
+    <name>ДатаИзменения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата изменения</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="6a84b600-e5ac-48ea-abb4-c49fa8fdcb53">
+    <name>Блюдо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Блюдо</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Блюда</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="433e0d31-f693-4775-b1a1-6d386790d291">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

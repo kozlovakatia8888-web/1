@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="41574f2b-7b12-435f-8ab1-4ac0abd4d165">
+  <producedTypes>
+    <objectType typeId="9796f998-a6fe-4c10-9e1f-e310168ea8fa" valueTypeId="7aae90bd-95c6-4447-a028-7660046028b0"/>
+    <refType typeId="d155f598-304d-47de-a479-164d6ca86269" valueTypeId="ff5d3b41-4f54-47dd-9638-7bfb7b98c060"/>
+    <selectionType typeId="f563b10e-e0c4-463d-b759-52e59e0364aa" valueTypeId="f95828ac-8fc0-4c6a-a68b-e29b121e27c2"/>
+    <listType typeId="bc58c910-65af-4835-940a-85ae40cea9c5" valueTypeId="325fe349-1336-42cf-a1b7-75bca69290b4"/>
+    <managerType typeId="f1fc3a9b-21c4-44e5-b791-07027efe9ae3" valueTypeId="5e961e69-f2d4-4bd0-aab2-14236c4d5a06"/>
+  </producedTypes>
+  <name>Продукты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Продукты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Продукты.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Продукты.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="931b79ba-44ed-4502-8e20-5e6dc55bb6ba">
+    <name>ЕдиницаИзмерения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Единица измерения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+</mdclass:Catalog>

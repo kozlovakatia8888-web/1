@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1ffa9928-a044-4606-9a22-fe7bcd5b651c">
+  <producedTypes>
+    <selectionType typeId="9c89f02c-1742-4ca4-9db1-b1e5f7c48b36" valueTypeId="8e52fd04-6f74-4bb3-a9ed-2a31d2394025"/>
+    <listType typeId="3529e234-b821-4f07-84e1-ae46962a06ab" valueTypeId="c4cb42f9-9c84-4e26-b3bd-b242f687ca09"/>
+    <managerType typeId="401acf9f-7675-41fc-98fe-753d5874d6fb" valueTypeId="09146e58-3a3f-4cd5-89a6-078973ec5e78"/>
+    <recordSetType typeId="f81f0f18-2fe4-49f7-9684-f50f2ef4a43d" valueTypeId="5c012fb9-8ca1-4a7e-b89a-0489913df2f3"/>
+    <recordKeyType typeId="85dde70a-f199-422f-99df-ec5810462b75" valueTypeId="800b4cd4-47ea-44a0-b3c6-ffe4407dc870"/>
+    <recordType typeId="fbb057d4-d469-458a-97da-35c5639357bf" valueTypeId="9d4c2ee1-164c-4206-9979-3bb50c609104"/>
+  </producedTypes>
+  <name>ВзаиморасчетыСПоставщиками</name>
+  <synonym>
+    <key>ru</key>
+    <value>Взаиморасчеты с поставщиками</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="906b0f61-63da-4379-ae53-e548840720a3">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма долга</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="ef2a4fec-ee23-4aee-b639-a9bc6eb5e422">
+    <name>Ресторан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ресторан</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Рестораны</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+  <dimensions uuid="9e165515-fbce-4db3-aade-ee06ed19ad18">
+    <name>Поставщик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставщик</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Поставщики</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+</mdclass:AccumulationRegister>

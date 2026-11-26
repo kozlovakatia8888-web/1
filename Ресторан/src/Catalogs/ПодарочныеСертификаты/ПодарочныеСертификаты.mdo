@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="810be9ac-aa7f-4b43-951b-3506326aa4df">
+  <producedTypes>
+    <objectType typeId="fa7c4ff9-01ea-4397-9fa1-e4ad30edc03d" valueTypeId="8bd08ef2-06c7-4e44-9870-d7df86d9af69"/>
+    <refType typeId="65a98be1-5ed2-4d9e-a31d-46c74ffa2fd4" valueTypeId="969e1475-d7fa-4540-8980-131f22786e25"/>
+    <selectionType typeId="9d754433-3df7-4c1f-9f83-123d6a39a63c" valueTypeId="fdf3da41-d57e-4c90-a180-3f5deccbbe12"/>
+    <listType typeId="43663315-6f85-4d4c-b398-82cf5c2a50ac" valueTypeId="34f24dcb-2e36-4359-a382-042c4c775fdb"/>
+    <managerType typeId="a3b6d424-cd1e-4253-a3bc-c3ab4fd65887" valueTypeId="82373319-6f7b-4a70-ae88-1cc693e1e712"/>
+  </producedTypes>
+  <name>ПодарочныеСертификаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подарочные сертификаты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ПодарочныеСертификаты.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="a96ddf9c-2414-42ce-8a8e-730e1da68608">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="55099903-a15d-4946-a368-069260fd43ad">
+    <name>ДатаВыдачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата выдачи</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5f7dba09-043c-4fe8-8937-58ae412e23f5">
+    <name>Заказ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заказ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.Заказ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3c1d50fd-6f0b-43cf-bf1c-614551fd5358">
+    <name>Напечатан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Напечатан</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <templates uuid="491e878f-376f-465c-bb44-5dcb374c2d3c">
+    <name>ПечатьСертификата</name>
+  </templates>
+</mdclass:Catalog>

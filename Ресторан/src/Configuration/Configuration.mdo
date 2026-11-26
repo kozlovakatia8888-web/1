@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6cf60e6c-3b5a-40f9-94a5-6bb2ca6cbd8c">
+  <name>Ресторан</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ресторан</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="89ce6a0c-6efd-4b44-8913-f0e644a7833a"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="004d0e72-e705-4d07-a14f-09c9b89831be"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="423153c9-bc80-4cb9-bbbe-144396dee7be"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="d90424b3-95d0-4059-ab80-a9dc6f881d6d"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="315d1c21-c8f1-443a-947a-dc91768094ff"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="ef17c0b1-a181-4114-b5ef-17fcb395aca1"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="2a8496f3-5717-4a9c-9423-b4fcbd4b3f11"/>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="d27ee455-7ed2-472d-9fc6-6a16ddf4501c">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.Заказы</subsystems>
+  <roles>Role.Администратор</roles>
+  <roles>Role.МенеджерРесторана</roles>
+  <roles>Role.Повар</roles>
+  <roles>Role.ОбслуживающйПерсонал</roles>
+  <commonModules>CommonModule.РаботаСоСправочником</commonModules>
+  <commonModules>CommonModule.РаботаСДокументами</commonModules>
+  <commonModules>CommonModule.РаботаСПользователями</commonModules>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.Рестораны</catalogs>
+  <catalogs>Catalog.Блюда</catalogs>
+  <catalogs>Catalog.Клиенты</catalogs>
+  <catalogs>Catalog.СкидочныеКарты</catalogs>
+  <catalogs>Catalog.ПодарочныеСертификаты</catalogs>
+  <catalogs>Catalog.Продукты</catalogs>
+  <catalogs>Catalog.Поставщики</catalogs>
+  <catalogs>Catalog.СтатьиДоходовИРасходов</catalogs>
+  <documents>Document.Заказ</documents>
+  <documents>Document.ПоступлениеПродуктов</documents>
+  <documents>Document.СписаниеПродуктов</documents>
+  <documents>Document.ОплатаПоставщику</documents>
+  <documents>Document.РецептураБлюда</documents>
+  <documents>Document.ПрочийРасход</documents>
+  <enums>Enum.РазделыМеню</enums>
+  <reports>Report.ПогашенныеСертификаты</reports>
+  <reports>Report.ПродажиОфициантов</reports>
+  <reports>Report.ОстаткиПродуктовОтчет</reports>
+  <reports>Report.ДолгиПоставщикам</reports>
+  <reports>Report.ДоходыИРасходы</reports>
+  <informationRegisters>InformationRegister.СтоимостьБлюда</informationRegisters>
+  <informationRegisters>InformationRegister.ОбязательныеОстатки</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.ОстаткиПродуктов</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.ВзаиморасчетыСПоставщиками</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.ДоходыИРасходы</accumulationRegisters>
+</mdclass:Configuration>

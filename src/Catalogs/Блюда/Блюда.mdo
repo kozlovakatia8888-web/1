@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="47eaaf8b-49e7-4278-ae27-08ca0e7a6d1f">
+  <producedTypes>
+    <objectType typeId="104ec5cb-c6a8-4cea-b641-a489b49ecd31" valueTypeId="e8984fa3-42f8-4b1e-b4ef-6fe6884e0858"/>
+    <refType typeId="204007db-b1da-446f-9471-6e793983db52" valueTypeId="55e14ed2-8932-49c6-88d5-e40e7550ab9e"/>
+    <selectionType typeId="6c2286cd-92bf-4d69-b2bc-ba799eff9c2c" valueTypeId="4b119416-e2dc-4cd7-ad63-2f98b060ad8f"/>
+    <listType typeId="1f6802ca-51a6-4f36-a5a6-8e179acd3065" valueTypeId="b925ae30-1b87-4a1d-ab2a-344cacf413b7"/>
+    <managerType typeId="cf6ebb03-5fee-471d-a671-5d63aac7da25" valueTypeId="f6610d12-007b-466d-9e70-39b625fb5475"/>
+  </producedTypes>
+  <name>Блюда</name>
+  <synonym>
+    <key>ru</key>
+    <value>Блюда</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Блюда.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Блюда.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="fefa2a9a-5f5b-452b-965f-948919bd4093">
+      <name>ПодарочныйСертификат</name>
+      <description>Подарочный сертификат</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Catalog.Блюда.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="c5eadfa9-4f23-4e3a-b42f-062ddea56a8c">
+    <name>Вес</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вес</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6f724c43-b7e9-46f7-a185-ec61e3c73a7e">
+    <name>Состав</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <extendedEdit>true</extendedEdit>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c25fcaa8-08a4-4617-8675-57d503e526f3">
+    <name>Калорийность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Калорийность на 100г</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3b805ee4-087f-4dff-b8c0-98347f446442">
+    <name>РазделыМеню</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разделы меню</value>
+    </synonym>
+    <type>
+      <types>EnumRef.РазделыМеню</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="afcd0226-4856-4687-a216-824fb60bbbb4">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

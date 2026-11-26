@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5e63956e-3a6d-49dc-8dc3-c15b15cc6e64">
+  <producedTypes>
+    <selectionType typeId="f11db536-8b08-4382-8a0a-238e585fd1bc" valueTypeId="2031d1ac-cb23-4d05-808e-d5588b9f5fef"/>
+    <listType typeId="322ca3f4-ef76-4ac1-865a-765ae16e2605" valueTypeId="77556524-62b7-45cf-9f3b-3502eb63bcf8"/>
+    <managerType typeId="d930fc7f-76e2-4983-b421-693aaa201300" valueTypeId="a3c3dfcf-3fdf-41ec-9d7d-5a35dda8c8e0"/>
+    <recordSetType typeId="b423e90e-cd0c-4c3d-a633-361dec3b46b1" valueTypeId="edc1dad3-15e7-44b1-a38e-d9a6008dce5b"/>
+    <recordKeyType typeId="c8d30685-3261-4087-8d2c-89eadd99efc7" valueTypeId="fd7760d8-2a10-489d-bf33-c1fbb5b24e9e"/>
+    <recordType typeId="d9da3040-9108-4c90-a8e8-623bae194cbf" valueTypeId="7549513e-5e77-4adf-89e8-4e57441e2605"/>
+    <recordManagerType typeId="c3b629e1-99c7-486a-a462-8d555cbf9241" valueTypeId="73fd9eae-dbd8-4d64-bdf6-fc17fdcd1b26"/>
+  </producedTypes>
+  <name>ОбязательныеОстатки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обязательные остатки продуктов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="ea6cdfbd-fa56-4f69-a81c-30aeaf4334ca">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обязательный остаток</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="a6903501-6ece-42b3-8a98-f1d774751e05">
+    <name>Ресторан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ресторан</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Рестораны</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="2322b972-d3d1-47c5-bddb-89fc43119a31">
+    <name>Продукт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Продукт</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Продукты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

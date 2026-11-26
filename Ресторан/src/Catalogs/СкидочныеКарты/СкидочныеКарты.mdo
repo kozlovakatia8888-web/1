@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2d66104b-a41f-40b3-855a-420483445f0b">
+  <producedTypes>
+    <objectType typeId="a7a821c3-a926-4fc9-a373-74cc2db0aeaa" valueTypeId="21721db5-1bfe-4e3e-a469-b5ff81d61a29"/>
+    <refType typeId="42a16c61-7c67-4928-a3d7-f90880fa944f" valueTypeId="892aea58-8313-45b0-aeb0-422b607bb69e"/>
+    <selectionType typeId="e159afc3-4ff7-4a36-99e2-61aed2dfec88" valueTypeId="1216081e-4e6b-4734-b222-ebb768aeaccd"/>
+    <listType typeId="132e16a1-1089-4a87-aa29-fe1f84b5b4cf" valueTypeId="d10a27ef-7b5c-4939-89af-681b319d22e9"/>
+    <managerType typeId="c8c1d4c9-286a-467e-95f1-40faf6f92773" valueTypeId="067f179f-b40c-42a6-8ffc-0f3bf12d5d62"/>
+  </producedTypes>
+  <name>СкидочныеКарты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Скидочные карты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СкидочныеКарты.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <owners>Catalog.Клиенты</owners>
+  <codeLength>12</codeLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="77de044c-80f9-462a-b49c-12e390d16660">
+    <name>ДатаВыдачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата выдачи</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a7f050bc-0402-46c1-a18b-adba112d4e0a">
+    <name>КтоВыдал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кто выдал</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

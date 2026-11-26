@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="df2bdfc6-eaef-4229-9e87-3fa823ebc05a">
+  <name>ОбслуживающйПерсонал</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обслуживающий персонал</value>
+  </synonym>
+</mdclass:Role>

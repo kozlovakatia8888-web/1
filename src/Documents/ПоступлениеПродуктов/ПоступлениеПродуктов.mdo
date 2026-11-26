@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="18265b7a-084e-4e1f-bbac-6be8b70b80a8">
+  <producedTypes>
+    <objectType typeId="df2ef1c0-6619-47d9-a6e1-e76f5860b0e7" valueTypeId="aed3576f-b5a0-4502-8331-0b1b7f7afdb9"/>
+    <refType typeId="dc71d6f4-08a0-43b4-8da1-71899a6b05a1" valueTypeId="3c8020a1-c156-4c6e-98a8-1a44463f1e9c"/>
+    <selectionType typeId="9bcd9046-108f-4951-9644-38c82dc37cba" valueTypeId="9ef87df8-d916-4129-bcc0-2173ec6d96b1"/>
+    <listType typeId="204975f3-39d7-493f-a446-0696c1734d11" valueTypeId="165db142-7616-4297-94ab-9baf1df0f035"/>
+    <managerType typeId="d2a30f6b-23d5-487e-a58f-2934a32dd966" valueTypeId="4585d5b8-647c-444e-a260-7b1f50426095"/>
+  </producedTypes>
+  <name>ПоступлениеПродуктов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поступление продуктов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПоступлениеПродуктов.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.ОстаткиПродуктов</registerRecords>
+  <registerRecords>AccumulationRegister.ВзаиморасчетыСПоставщиками</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="37c0a67f-beda-4ce5-a8ff-d90682fa1c7e">
+    <name>Ресторан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ресторан</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Рестораны</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="90238a71-810f-401f-b0f5-7b36e5389d31">
+    <name>Поставщик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставщик</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Поставщики</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <tabularSections uuid="51befa2d-bde1-4339-b489-538f6837353f">
+    <producedTypes>
+      <objectType typeId="2942105a-b25e-45b7-b663-1401a0f294b1" valueTypeId="8b4408c4-4d37-49f2-8a8a-ccd23f1a0001"/>
+      <rowType typeId="4c9f49db-02e5-40f4-a585-cd7b29c24e78" valueTypeId="27d8ca54-74f7-4c63-8e13-473d0ae24f79"/>
+    </producedTypes>
+    <name>Продукты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Продукты</value>
+    </synonym>
+    <fillChecking>ShowError</fillChecking>
+    <attributes uuid="9d59e5b1-cde1-4034-af6f-66c0ae5e5729">
+      <name>Продукт</name>
+      <synonym>
+        <key>ru</key>
+        <value>Продукт</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Продукты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+    </attributes>
+    <attributes uuid="95a53e24-d351-4f27-9050-3f9532cedb60">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+    </attributes>
+    <attributes uuid="b09179ec-8a77-4bf2-a7a2-cfa99b2f1521">
+      <name>Сумма</name>
+      <synonym>
+        <key>ru</key>
+        <value>Стоимость</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

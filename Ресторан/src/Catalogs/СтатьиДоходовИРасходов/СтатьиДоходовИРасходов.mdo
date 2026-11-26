@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="71c61eb4-e549-4522-acf1-a43c3a4214f7">
+  <producedTypes>
+    <objectType typeId="ba243c27-44fd-4d6e-94a5-c81948cbe928" valueTypeId="b52337e2-2ded-422c-8e16-8c81c2729cfe"/>
+    <refType typeId="7fcb5d33-9bd8-448d-aff4-7423749df7ac" valueTypeId="7463169f-0f33-4e4c-8d66-48d8631a90e3"/>
+    <selectionType typeId="3acb18cf-67a4-4f40-83b2-98c14945e226" valueTypeId="fa526c56-df5e-46b0-bd2d-ff1a87a1f62b"/>
+    <listType typeId="3ed76104-d744-467a-bc17-42ebb6f8e0c3" valueTypeId="1ddb7a0f-4dfe-4124-b06c-0cddd7cff358"/>
+    <managerType typeId="c2491abb-38ea-43fd-bd57-57bf22a1bad9" valueTypeId="346b21dd-aa0f-4a5a-ae77-9a48cd017aff"/>
+  </producedTypes>
+  <name>СтатьиДоходовИРасходов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статьи доходов и расходов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СтатьиДоходовИРасходов.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.СтатьиДоходовИРасходов.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

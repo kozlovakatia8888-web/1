@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="23eae4d4-3507-46e8-b845-a001d942846c">
+  <producedTypes>
+    <objectType typeId="4d953072-2fad-479b-8eca-e1ae08d7e495" valueTypeId="6e12827a-bc16-4f11-9912-be2d09277b0c"/>
+    <managerType typeId="48032df6-8b07-4525-94f3-34885ad4e33e" valueTypeId="16426cff-1e93-439f-b9d4-3fcfa1e5a933"/>
+  </producedTypes>
+  <name>ДолгиПоставщикам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ведомость взаиморасчётов с поставщиками</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ДолгиПоставщикам.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="bcedd54d-d023-40ed-80e6-4b08e6a14501">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7ceaaf0e-a353-48bf-8e6e-62b3e50d735a">
+  <producedTypes>
+    <selectionType typeId="81c74495-a75d-407e-9ace-e802207582b2" valueTypeId="f1455f93-e275-4fc0-84b4-c1a60d841023"/>
+    <listType typeId="18c6c7a1-d778-4d3c-92e6-237d8a80c826" valueTypeId="5527f220-eb59-423c-ae44-a46f51486b4d"/>
+    <managerType typeId="2c54292f-1f8a-4a3b-861b-f9213d362dfd" valueTypeId="58fe544a-3dad-4c03-8cd4-27eb4969d5e9"/>
+    <recordSetType typeId="632b2c47-5fa8-4b3b-9fe8-4eeeff5aeac0" valueTypeId="da25fb4e-ac89-41ed-98f8-9cb96bb7b6f6"/>
+    <recordKeyType typeId="a7835799-999d-457b-ba0c-04b0ea95339a" valueTypeId="396ed147-a196-4c20-95b0-5ffccf381055"/>
+    <recordType typeId="9cb0aeb2-6250-4e22-97fe-e9a186a22762" valueTypeId="07aa727f-71eb-4386-a327-ba0328f5e5f4"/>
+  </producedTypes>
+  <name>ОстаткиПродуктов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки продуктов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="db51dc58-8e21-4a79-a72a-e9dba7c5111f">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="e92d8c9a-d2f7-41da-9ced-3e771d22c0c6">
+    <name>Стоимость</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стоимость</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="d5e76266-0988-493a-b759-e6b61e988979">
+    <name>Ресторан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ресторан</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Рестораны</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+  <dimensions uuid="aff7567d-27d5-4d08-be68-aba1bd2b0c41">
+    <name>Продукт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Продукт</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Продукты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+</mdclass:AccumulationRegister>

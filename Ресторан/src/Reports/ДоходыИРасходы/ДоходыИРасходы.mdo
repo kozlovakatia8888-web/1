@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cb390b29-7436-47ce-8a27-1af25460b23e">
+  <producedTypes>
+    <objectType typeId="ce057d12-14a2-41cb-a77a-271dc83823ee" valueTypeId="5f304793-5d9d-4614-801c-6761836d812a"/>
+    <managerType typeId="7bc72eae-4447-4b51-bba0-ae3869b12bb6" valueTypeId="caa73c01-0aad-41b0-843c-53b5bbce0dfd"/>
+  </producedTypes>
+  <name>ДоходыИРасходы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Доходы и расходы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <templates uuid="03f8cdf4-6619-4a75-bf7d-d3e393b6be3e">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

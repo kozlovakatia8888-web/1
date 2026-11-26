@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="970b3067-ca58-4761-8c1b-814e69d3f973">
+  <producedTypes>
+    <objectType typeId="1c4c0a65-3105-431b-b9f8-bf68fbfa1d43" valueTypeId="9a0f501d-d51c-4bab-a66d-c28f926a0dc3"/>
+    <refType typeId="25c66be8-3524-4ab5-9fb9-fc3e4ec60caf" valueTypeId="a62f60d4-63bf-4fc9-bc9d-53575ad1b9a7"/>
+    <selectionType typeId="85ce081c-093a-499c-81f2-43d4f211c607" valueTypeId="67d949be-0dbc-453d-be45-57730d298fab"/>
+    <listType typeId="aba3e924-a1a9-4bf5-ab9f-62b562f622ae" valueTypeId="10a27288-4e3d-4885-9807-f914744157bd"/>
+    <managerType typeId="adbec84e-563d-40b8-b35c-609e2fd1f828" valueTypeId="7025a6e7-79af-4352-bb89-f27fb62b963e"/>
+  </producedTypes>
+  <name>ОплатаПоставщику</name>
+  <synonym>
+    <key>ru</key>
+    <value>Оплата поставщику</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ОплатаПоставщику.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ОплатаПоставщику.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>AccumulationRegister.ВзаиморасчетыСПоставщиками</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="6471541b-e9f4-459a-acf1-39f2d406a658">
+    <name>Ресторан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ресторан</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Рестораны</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="4295bf1b-b9d7-400c-a464-515a668efc65">
+    <name>Поставщик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставщик</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Поставщики</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="cab4aaf7-6515-49fc-a4d4-4d42302ce8ab">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <forms uuid="d1f62a86-7859-4ab2-892f-8bdcd33cd942">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Document>

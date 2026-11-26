@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6b09701e-9454-4ec8-99b9-194bb32887f2">
+  <producedTypes>
+    <objectType typeId="cb2bc918-c669-4e50-9010-40001509883f" valueTypeId="c9cd2f2d-abdd-4718-af51-b8ddd83c946f"/>
+    <refType typeId="aea5c870-35e8-4bb7-b076-b5b46eaf3d85" valueTypeId="5ff8ffef-cd09-49d3-8fae-8bae8ed62560"/>
+    <selectionType typeId="d80d425c-f46a-4433-9b6b-a569789fc070" valueTypeId="fc534dde-32b3-409e-84a8-90ee2e716e4c"/>
+    <listType typeId="dada6d9d-709c-4ae7-8461-e72735c02081" valueTypeId="82262a34-e528-4854-9d8e-3b96a19b54b4"/>
+    <managerType typeId="7b63683f-2231-476b-8e20-475b0029df35" valueTypeId="04cec9b5-800f-45d0-bdf6-2e05e6e9bcc0"/>
+  </producedTypes>
+  <name>РецептураБлюда</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рецептура блюда</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.РецептураБлюда.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <posting>Deny</posting>
+  <attributes uuid="e0163a05-02c0-4e71-89e2-ecae67f451d3">
+    <name>Блюдо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Блюдо</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Блюда</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="30e8dfc7-0852-4d39-a993-5673486f48ca">
+    <name>ВремяПриготовления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время приготовления, мин</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <tabularSections uuid="faec1db1-1070-4a53-94c0-f54c8c900107">
+    <producedTypes>
+      <objectType typeId="2db57548-5ffa-49f1-98ce-fa609d73a3f7" valueTypeId="87c9bfd1-2b65-4093-8f2d-c5f005d16d54"/>
+      <rowType typeId="0c0e9c7c-1fad-47b3-9efb-b235aba3239b" valueTypeId="e02045b9-07b4-4b6b-b4dc-ec6e0753c538"/>
+    </producedTypes>
+    <name>Ингредиенты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ингредиенты</value>
+    </synonym>
+    <fillChecking>ShowError</fillChecking>
+    <attributes uuid="d05bd334-46d6-4c64-9cef-1b8bd020e4f6">
+      <name>Продукт</name>
+      <synonym>
+        <key>ru</key>
+        <value>Ингредиент</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Продукты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+    </attributes>
+    <attributes uuid="1c3b2cce-e38a-4bf1-a38b-08e5a3f35c0a">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество (вес/объем/шт.)</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+    </attributes>
+  </tabularSections>
+  <commands uuid="f867e249-1669-4700-af6e-3b692c5bda78">
+    <name>РасчетСебестоимости</name>
+    <synonym>
+      <key>ru</key>
+      <value>Показать расчет себестоимости</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType>
+      <types>DocumentRef.РецептураБлюда</types>
+    </commandParameterType>
+    <parameterUseMode>Single</parameterUseMode>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Document>
